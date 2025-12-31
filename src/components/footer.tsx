@@ -16,7 +16,7 @@ export default function Footer() {
 				<div className="grid grid-cols-1 md:grid-cols-3 gap-8">
 					<div>
 						<h3 className="text-xl font-bold mb-4">
-							Skills & Tech Service Center{" "}
+							MASH-TECH Service Center{" "}
 						</h3>
 						<p className="text-gray-400">
 							All in one solution to phone repair services, Laptop & desktop
@@ -36,7 +36,7 @@ export default function Footer() {
 								</Link>
 							</li>
 						
-							<li>
+							{/* <li>
 								<Link
 									to="/products"
 									className="hover:text-white gap-2 transition-colors flex"
@@ -44,7 +44,7 @@ export default function Footer() {
 									<ShoppingBag className="size-6 text-gray-700" />
 									Shop
 								</Link>
-							</li>
+							</li> */}
 							<li>
 								<Link
 									to="/about-us"
@@ -86,17 +86,17 @@ export default function Footer() {
 									More Contact info
 								</Link>
 							</p>
-							<a href="mailto:raymonjohns@hmail.com">
+							<a href="mailto:oduortonny@gmail.com">
 								<p className="mt-2 mb-2 flex gap-2">
 									<MailIcon className="size-6 text-gray-700 " />
-									raymonjohns@gmail.com
+									oduortonny@gmail.com
 								</p>
 							</a>
 							
-							<a className="mt-4" href="tel:+256751621506">
+							<a className="mt-4" href="tel:+256709331572">
 								<p className="flex gap-2">
 									<PhoneIcon className="size-6 text-gray-700" />
-									(+256) 75162-1506
+									(+256) 709 -331572
 								</p>
 							</a>
 						</address>
@@ -104,7 +104,7 @@ export default function Footer() {
 				</div>
 				<div className="border-t border-gray-800 mt-8 pt-6 text-center text-gray-500">
 					<p>
-						&copy; {new Date().getFullYear()} Skills & Tech Service Center | All
+						&copy; {new Date().getFullYear()} MASH-TECH Service Center | All
 						rights reserved.
 					</p>
 				</div>

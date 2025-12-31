@@ -23,9 +23,9 @@ export default function Header() {
 						<NavLink to="/" active={pathname === "/"}>
 							HOME
 						</NavLink>
-						<NavLink to="/products" active={pathname.includes("/products")}>
+						{/* <NavLink to="/products" active={pathname.includes("/products")}>
 							SHOP
-						</NavLink>
+						</NavLink> */}
 						<NavLink to="/services" active={pathname.includes("/services")}>
 							SERVICES
 						</NavLink>
@@ -35,9 +35,9 @@ export default function Header() {
 						<NavLink to="/contact" active={pathname === "/our-contact"}>
 							CONTACT
 						</NavLink>
-						<NavLink to="/partners" active={pathname === "/partners"}>
+						{/* <NavLink to="/partners" active={pathname === "/partners"}>
 							PARTNERS
-						</NavLink>
+						</NavLink> */}
 					</nav>
 					<div className="flex items-center space-x-4">
 						<a
@@ -77,12 +77,12 @@ export default function Header() {
 							<MobileNavLink to="/" onClick={() => setIsMenuOpen(false)}>
 								HOME
 							</MobileNavLink>
-							<MobileNavLink
+							{/* <MobileNavLink
 								to="/products"
 								onClick={() => setIsMenuOpen(false)}
 							>
 								SHOP
-							</MobileNavLink>
+							</MobileNavLink> */}
 							<MobileNavLink
 								to="/services"
 								onClick={() => setIsMenuOpen(false)}
@@ -98,12 +98,12 @@ export default function Header() {
 							<MobileNavLink to="/contact" onClick={() => setIsMenuOpen(false)}>
 								CONTACT
 							</MobileNavLink>
-							<MobileNavLink
+							{/* <MobileNavLink
 								to="/partners"
 								onClick={() => setIsMenuOpen(false)}
 							>
 								PARTNERS
-							</MobileNavLink>
+							</MobileNavLink> */}
 						</nav>
 					</div>
 				</div>

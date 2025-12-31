@@ -275,7 +275,7 @@ function App() {
 						}}
 					>
 						<h2 className="text-4xl md:text-4xl mb-6 text-gray-900 font-extrabold">
-							<u>SKILLS & TECH SERVICE CENTER</u>
+							<u>MASH-TECH</u>
 						</h2>
 						<p className="text-gray-600 mb-6 text-lg">
 							We take pride in our work and stand behind every repair with our
